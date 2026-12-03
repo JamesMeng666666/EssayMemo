@@ -90,6 +90,11 @@ const ADVS = new Set([
 ['electric', 'expensive', 'affordable', 'global', 'continuous', 'low', 'carbon', 'broken', 'responsible', 'honest', 'real', 'valuable', 'better'].forEach(word => ADJS.add(word));
 ['hardly', 'widely', 'far', 'enough', 'gently', 'around'].forEach(word => ADVS.add(word));
 
+// Vocabulary for the 9AU6 word-hiding practice levels.
+['union', 'campaign', 'diet', 'nutrition', 'approaches', 'meal', 'grain', 'product', 'fat', 'weight', 'sugar', 'option'].forEach(word => NOUNS.add(word));
+['launching', 'concentrate', 'adopting', 'cutting', 'taking', 'contain', 'drinking', 'embrace', 'shows', 'helps', 'included'].forEach(word => VERBS.add(word));
+['fellow', 'balanced', 'crucial', 'worth', 'fried', 'soft'].forEach(word => ADJS.add(word));
+
 // Improved Tokenizer that handles whitespace correctly
 export const smartTokenize = (text: string): Token[] => {
    const tokens: Token[] = [];
@@ -755,10 +760,93 @@ Li Ming`,
                 grammarPoints: "信件署名。"
             }
         ]
+    },
+    {
+        title: "9AU6: Healthy Eating, Healthy Growth",
+        audioPath: "/audio/9au6.wav",
+        content: `Dear fellow students,
+
+Our Student Union is launching a campaign called "Healthy Eating, Healthy Growth". I'm writing to call on all of us to have a balanced diet.
+
+A balanced diet plays a crucial role in providing energy and nutrition for us to get through the day. In addition, research shows that students who stick to healthy diets tend to concentrate better in class.
+
+To keep a balanced diet, the following approaches are worth adopting. To begin with, whenever we plan our meals, make sure that different food groups such as fruit, vegetables, and grain products are included. What’s more, cutting down on fried food helps us avoid taking in too much fat, which makes it easier to keep a healthy weight. Last but not least, since soft drinks contain a lot of sugar, drinking plenty of water is a much healthier option.
+
+Small changes can make a big difference. Let's start with today's breakfast and embrace a balanced diet!
+
+Yours,
+Li Hua`,
+        sentences: [
+            {
+                english: "Dear fellow students,",
+                chinese: "亲爱的同学们：",
+                grammarPoints: "1. Dear + 称呼是书信或倡议书常用的开头。\n2. fellow students 同学们，fellow 在这里表示“同类的、同伴的”。"
+            },
+            {
+                english: "Our Student Union is launching a campaign called \"Healthy Eating, Healthy Growth\".",
+                chinese: "我们学生会正在开展一项名为“健康饮食，健康成长”的宣传活动。",
+                grammarPoints: "1. Student Union 学生会。\n2. is launching 是现在进行时，表示正在开展的活动；launch a campaign 发起一项活动。\n3. called ... 是过去分词短语作后置定语，修饰 campaign，意为“名叫……的”。"
+            },
+            {
+                english: "I'm writing to call on all of us to have a balanced diet.",
+                chinese: "我写这封倡议书，是为了号召我们所有人均衡饮食。",
+                grammarPoints: "1. I'm writing to do sth. 是书信中说明写作目的的常用句型。\n2. call on sb. to do sth. 号召某人做某事。\n3. have a balanced diet 均衡饮食。"
+            },
+            {
+                english: "A balanced diet plays a crucial role in providing energy and nutrition for us to get through the day.",
+                chinese: "均衡饮食在为我们提供度过一天所需的能量和营养方面起着至关重要的作用。",
+                grammarPoints: "1. play a crucial role in doing sth. 在做某事方面起至关重要的作用，in 是介词，后接动名词。\n2. energy 能量；nutrition 营养。\n3. for sb. to do sth. 是带逻辑主语的不定式结构。\n4. get through the day 度过一天。"
+            },
+            {
+                english: "In addition, research shows that students who stick to healthy diets tend to concentrate better in class.",
+                chinese: "此外，研究表明，坚持健康饮食的学生往往能在课堂上更好地集中注意力。",
+                grammarPoints: "1. In addition 此外，用于补充信息。\n2. that 引导宾语从句，作 shows 的宾语。\n3. who stick to healthy diets 是定语从句，修饰 students；stick to 坚持，to 是介词。\n4. tend to do sth. 往往会做某事；concentrate 集中注意力。\n5. better 是 well 的比较级，在这里修饰 concentrate。"
+            },
+            {
+                english: "To keep a balanced diet, the following approaches are worth adopting.",
+                chinese: "为了保持均衡饮食，以下方法值得采用。",
+                grammarPoints: "1. To keep a balanced diet 是不定式短语作目的状语。\n2. the following approaches 以下方法。\n3. be worth doing 值得做，通常用动名词的主动形式表达被动含义。\n4. adopt an approach 采用一种方法。"
+            },
+            {
+                english: "To begin with, whenever we plan our meals, make sure that different food groups such as fruit, vegetables, and grain products are included.",
+                chinese: "首先，每当我们安排饮食时，都要确保包含水果、蔬菜和谷物制品等不同类别的食物。",
+                grammarPoints: "1. To begin with 首先。\n2. whenever 在这里表示“每当”，引导时间状语从句。\n3. make sure that ... 确保……，主句是省略主语 you 的祈使句。\n4. such as 例如，用于列举。\n5. are included 是一般现在时的被动语态。"
+            },
+            {
+                english: "What’s more, cutting down on fried food helps us avoid taking in too much fat, which makes it easier to keep a healthy weight.",
+                chinese: "而且，减少油炸食品的摄入有助于我们避免摄入过多脂肪，这让我们更容易保持健康的体重。",
+                grammarPoints: "1. What's more 而且。\n2. cut down on 减少；cutting down on fried food 是动名词短语作主语，谓语用单数 helps。\n3. avoid doing sth. 避免做某事；take in 在这里指“摄入”。\n4. too much 修饰不可数名词 fat。\n5. which 引导非限制性定语从句，指代前面整件事。\n6. make it + 形容词 + to do sth. 使做某事变得……，it 是形式宾语。"
+            },
+            {
+                english: "Last but not least, since soft drinks contain a lot of sugar, drinking plenty of water is a much healthier option.",
+                chinese: "最后但同样重要的是，由于软饮料含有大量糖分，多喝水是健康得多的选择。",
+                grammarPoints: "1. Last but not least 最后但同样重要的是。\n2. since 在这里表示“由于”，引导原因状语从句。\n3. soft drinks 软饮料；contain 含有。\n4. drinking plenty of water 是动名词短语作主语，谓语用单数 is。\n5. much 可以修饰比较级 healthier，表示“健康得多”。"
+            },
+            {
+                english: "Small changes can make a big difference.",
+                chinese: "小小的改变也能带来很大的影响。",
+                grammarPoints: "1. can 后接动词原形。\n2. make a big difference 产生很大影响、带来很大改变。"
+            },
+            {
+                english: "Let's start with today's breakfast and embrace a balanced diet!",
+                chinese: "让我们从今天的早餐开始，拥抱均衡饮食吧！",
+                grammarPoints: "1. Let's + 动词原形用于提出建议或发出号召。\n2. start with 从……开始。\n3. start 和 embrace 是由 and 连接的并列动词。\n4. embrace 在这里意为“欣然接受、积极采纳”。"
+            },
+            {
+                english: "Yours,",
+                chinese: "你们的，",
+                grammarPoints: "Yours 是英文书信常用的结尾敬语。"
+            },
+            {
+                english: "Li Hua",
+                chinese: "李华",
+                grammarPoints: "倡议书署名。"
+            }
+        ]
     }
 ];
 
-// Keep all built-in essays in descending course order, starting with 9AU4.
+// Keep all built-in essays in descending course order.
 export const INITIAL_ESSAYS: Essay[] = [...SEVENTH_GRADE_ESSAYS, ...RAW_ESSAYS].reverse().map(raw => ({
     id: uuidv4(),
     title: raw.title,
