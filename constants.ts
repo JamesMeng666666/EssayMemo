@@ -95,6 +95,11 @@ const ADVS = new Set([
 ['launching', 'concentrate', 'adopting', 'cutting', 'taking', 'contain', 'drinking', 'embrace', 'shows', 'helps', 'included'].forEach(word => VERBS.add(word));
 ['fellow', 'balanced', 'crucial', 'worth', 'fried', 'soft'].forEach(word => ADJS.add(word));
 
+// Vocabulary for the 9AU8 word-hiding practice levels.
+['asia', 'pacific', 'youth', 'honor', 'postcard', 'carrier', 'beauty', 'bridge', 'talks'].forEach(word => NOUNS.add(word));
+['mixes', 'linking', 'recall'].forEach(word => VERBS.add(word));
+['natural', 'perfect', 'light', 'warm', 'happy'].forEach(word => ADJS.add(word));
+
 // Improved Tokenizer that handles whitespace correctly
 export const smartTokenize = (text: string): Token[] => {
    const tokens: Token[] = [];
@@ -841,6 +846,84 @@ Li Hua`,
                 english: "Li Hua",
                 chinese: "李华",
                 grammarPoints: "倡议书署名。"
+            }
+        ]
+    },
+    {
+        title: "9AU8: A Gift from Shenzhen",
+        audioPath: "/audio/9au8.wav",
+        content: `Dear friends,
+
+I am Li Hua, a middle school volunteer for this Asia-Pacific youth exchange activity. Welcome to Shenzhen! It is my great honor to meet all of you and share our city’s culture with you.
+
+The gift I’d like to present is a set of postcards with wonderful pictures of Shenzhen. On them you can admire our famous landmarks and attractive natural views that are well worth seeing. Postcards serve as perfect carriers of stories. They show how our city mixes fast development with natural beauty. What's more, they are light and convenient to carry around. We hope these cards can act as a cultural bridge linking us together. Whenever you see them, you will recall our warm talks and this unforgettable cultural journey.
+
+I hope you will like this gift. Wish you a happy time in Shenzhen.`,
+        sentences: [
+            {
+                english: "Dear friends,",
+                chinese: "亲爱的朋友们：",
+                grammarPoints: "Dear + 称呼是演讲或书信常用的开头，这里用 friends 向来宾表达友好。"
+            },
+            {
+                english: "I am Li Hua, a middle school volunteer for this Asia-Pacific youth exchange activity.",
+                chinese: "我是李华，是本次亚太青少年交流活动的一名中学生志愿者。",
+                grammarPoints: "1. a middle school volunteer ... 是同位语，进一步说明 Li Hua 的身份。\n2. Asia-Pacific 亚太地区的。\n3. youth exchange activity 青少年交流活动。\n4. volunteer 在这里是名词，意为“志愿者”。"
+            },
+            {
+                english: "Welcome to Shenzhen!",
+                chinese: "欢迎来到深圳！",
+                grammarPoints: "Welcome to + 地点，表示“欢迎来到……”，是欢迎演讲中的常用表达。"
+            },
+            {
+                english: "It is my great honor to meet all of you and share our city’s culture with you.",
+                chinese: "能够与大家见面，并向大家分享我们城市的文化，我深感荣幸。",
+                grammarPoints: "1. It is my great honor to do sth. 我非常荣幸做某事；it 是形式主语，不定式短语是真正的主语。\n2. meet 和 share 是由 and 连接的并列动词，共用前面的 to。\n3. share sth. with sb. 与某人分享某物。\n4. our city's culture 我们城市的文化，city's 是名词所有格。"
+            },
+            {
+                english: "The gift I’d like to present is a set of postcards with wonderful pictures of Shenzhen.",
+                chinese: "我想赠送的礼物是一套印有深圳美丽图片的明信片。",
+                grammarPoints: "1. I'd like to do sth. = I would like to do sth.，表示“我想做某事”。\n2. I’d like to present 是省略了关系代词的定语从句，修饰 gift。\n3. present 在这里是动词，意为“赠送”。\n4. a set of postcards 一套明信片；with ... 是介词短语，说明明信片上的内容。"
+            },
+            {
+                english: "On them you can admire our famous landmarks and attractive natural views that are well worth seeing.",
+                chinese: "在这些明信片上，你们可以欣赏到深圳著名的地标和很值得一看的迷人自然景色。",
+                grammarPoints: "1. On them 指“在这些明信片上”，介词短语位于句首作状语。\n2. admire 在这里意为“欣赏”。\n3. that are well worth seeing 是定语从句，修饰前面提到的景物。\n4. be well worth doing 很值得做某事，通常用动名词的主动形式表达被动含义。"
+            },
+            {
+                english: "Postcards serve as perfect carriers of stories.",
+                chinese: "明信片是承载故事的绝佳载体。",
+                grammarPoints: "1. serve as 充当、用作。\n2. carrier 是名词，意为“载体”；carriers of stories 故事的载体。"
+            },
+            {
+                english: "They show how our city mixes fast development with natural beauty.",
+                chinese: "它们展示了我们的城市如何将快速发展与自然之美融为一体。",
+                grammarPoints: "1. They 指前文的 postcards。\n2. how 引导宾语从句，作 show 的宾语，使用陈述语序。\n3. mix A with B 将 A 与 B 融合。\n4. natural beauty 自然之美。"
+            },
+            {
+                english: "What's more, they are light and convenient to carry around.",
+                chinese: "而且，它们轻巧，便于随身携带。",
+                grammarPoints: "1. What's more 而且，用于补充说明。\n2. light 在这里是形容词，意为“轻的”，与 convenient 并列作表语。\n3. be convenient to do sth. 做某事很方便。\n4. carry around 随身携带。"
+            },
+            {
+                english: "We hope these cards can act as a cultural bridge linking us together.",
+                chinese: "我们希望这些明信片能成为连接彼此的文化桥梁。",
+                grammarPoints: "1. hope 后接省略了 that 的宾语从句。\n2. act as 充当。\n3. a cultural bridge 文化桥梁。\n4. linking us together 是现在分词短语作后置定语，修饰 bridge；link ... together 把……联系在一起。"
+            },
+            {
+                english: "Whenever you see them, you will recall our warm talks and this unforgettable cultural journey.",
+                chinese: "每当你们看到这些明信片，就会想起我们亲切的交谈和这段难忘的文化之旅。",
+                grammarPoints: "1. whenever 在这里表示“每当”，引导时间状语从句。\n2. 谈论将来时，时间状语从句用一般现在时，主句可用一般将来时。\n3. recall 回想起；unforgettable 难忘的。\n4. our warm talks 和 this unforgettable cultural journey 是由 and 连接的并列宾语。"
+            },
+            {
+                english: "I hope you will like this gift.",
+                chinese: "我希望你们会喜欢这份礼物。",
+                grammarPoints: "1. hope 后接省略了 that 的宾语从句。\n2. will + 动词原形表示将来。\n3. this gift 指前文推荐的一套深圳明信片。"
+            },
+            {
+                english: "Wish you a happy time in Shenzhen.",
+                chinese: "祝你们在深圳度过愉快的时光。",
+                grammarPoints: "1. Wish you ... 是祝福语，这里省略了主语 I。\n2. wish sb. + 名词短语，表示“祝某人……”。\n3. a happy time 愉快的时光。"
             }
         ]
     }
