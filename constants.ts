@@ -100,6 +100,12 @@ const ADVS = new Set([
 ['mixes', 'linking', 'recall'].forEach(word => VERBS.add(word));
 ['natural', 'perfect', 'light', 'warm', 'happy'].forEach(word => ADJS.add(word));
 
+// Vocabulary from the complete ninth-grade essay collection.
+['tu', 'youyou', 'peking', 'university', 'scientist', 'medicine', 'herb', 'malaria', 'cure', 'qinghaosu', 'nobel', 'prize', 'physiology', 'determination', 'dedication', 'society', 'fang', 'ne', 'zha', 'yang', 'yu', 'film', 'fantasy', 'identity', 'enemies', 'frame', 'painting', 'plot', 'enthusiasm', 'distraction', 'platform', 'pile', 'knowledge', 'advice', 'eagerness'].forEach(word => NOUNS.add(word));
+['dedicated', 'led', 'tested', 'managed', 'discover', 'saving', 'watched', 'continues', 'battles', 'struggles', 'accepts', 'reminds', 'believes', 'delivers', 'concerns', 'lose', 'flip', 'accumulate', 'gain', 'stimulate', 'spare'].forEach(word => VERBS.add(word));
+['countless', 'remarkable', 'selfless', 'fitting', 'animated', 'demonic', 'powerful', 'visual', 'increasing', 'beneficial', 'appropriate'].forEach(word => ADJS.add(word));
+['absolutely', 'deeply', 'physically', 'mentally'].forEach(word => ADVS.add(word));
+
 // Improved Tokenizer that handles whitespace correctly
 export const smartTokenize = (text: string): Token[] => {
    const tokens: Token[] = [];
@@ -512,6 +518,74 @@ Li Hua`,
         ]
     },
     {
+        title: "9AU1: Tu Youyou: a great Chinese female scientist",
+        audioPath: "/audio/9au1.wav",
+        content: `Among countless great people who light up the world, Tu Youyou is definitely one of the most remarkable.
+
+Tu Youyou was born in 1930. From a young age, she showed a strong interest in science. Later, she studied medicine at Peking University and dedicated herself to medical research.
+
+Tu is known for her strong will and selfless devotion. With the goal of saving lives in mind, she led her team to study herbs for a malaria cure. She even tested the new medicine on herself. Through years of hard work, they managed to discover qinghaosu, saving millions of lives around the world. It is fitting that she won the Nobel Prize in Physiology or Medicine in 2015 and is considered a national hero.
+
+From Tu Youyou, I’ve learned that determination and selfless dedication are the key to success. I will follow her example, study hard, and do my best to make contributions to society one day.`,
+        sentences: [
+            {
+                english: "Among countless great people who light up the world, Tu Youyou is definitely one of the most remarkable.",
+                chinese: "在无数照亮世界的伟人中，屠呦呦无疑是最杰出的人物之一。",
+                grammarPoints: "1. among 表示“在……之中”，用于三者或三者以上。\n2. who light up the world 是定语从句，修饰 great people；light up 照亮。\n3. one of the most remarkable 表示“最杰出的……之一”，这里省略了前文提到的 people。\n4. countless 无数的；remarkable 杰出的。"
+            },
+            {
+                english: "Tu Youyou was born in 1930.",
+                chinese: "屠呦呦于1930年出生。",
+                grammarPoints: "be born in + 年份，表示“出生于某年”，叙述过去的出生时间用 was born。"
+            },
+            {
+                english: "From a young age, she showed a strong interest in science.",
+                chinese: "她从小就对科学表现出浓厚的兴趣。",
+                grammarPoints: "1. from a young age 从小。\n2. show a strong interest in ... 对……表现出浓厚的兴趣，in 后接名词或动名词。"
+            },
+            {
+                english: "Later, she studied medicine at Peking University and dedicated herself to medical research.",
+                chinese: "后来，她在北京大学学习医学，并投身于医学研究。",
+                grammarPoints: "1. studied 和 dedicated 是由 and 连接的并列谓语，均使用一般过去时。\n2. dedicate oneself to ... 献身于、致力于……，to 是介词。\n3. medical research 医学研究。"
+            },
+            {
+                english: "Tu is known for her strong will and selfless devotion.",
+                chinese: "屠呦呦以坚强的意志和无私的奉献精神而闻名。",
+                grammarPoints: "1. be known for ... 因……而闻名。\n2. strong will 坚强的意志，will 在这里是名词。\n3. selfless devotion 无私的奉献。"
+            },
+            {
+                english: "With the goal of saving lives in mind, she led her team to study herbs for a malaria cure.",
+                chinese: "怀着挽救生命的目标，她带领团队研究草药，寻找治疗疟疾的方法。",
+                grammarPoints: "1. with ... in mind 心中怀有……。\n2. the goal of doing sth. 做某事的目标，of 后接动名词。\n3. lead sb. to do sth. 带领某人做某事，led 是 lead 的过去式。\n4. herb 草药；malaria 疟疾；cure 在这里是名词，表示“疗法”。"
+            },
+            {
+                english: "She even tested the new medicine on herself.",
+                chinese: "她甚至在自己身上试验这种新药。",
+                grammarPoints: "1. even 甚至，用于强调。\n2. test ... on ... 在……上试验……。\n3. herself 是反身代词，强调试验对象是她自己。"
+            },
+            {
+                english: "Through years of hard work, they managed to discover qinghaosu, saving millions of lives around the world.",
+                chinese: "经过多年的努力，他们成功发现了青蒿素，挽救了世界各地数百万人的生命。",
+                grammarPoints: "1. through years of hard work 经过多年的努力。\n2. manage to do sth. 设法成功做成某事。\n3. saving ... 是现在分词短语，补充说明这一发现带来的结果。\n4. millions of 数百万的；around the world 世界各地。"
+            },
+            {
+                english: "It is fitting that she won the Nobel Prize in Physiology or Medicine in 2015 and is considered a national hero.",
+                chinese: "她于2015年获得诺贝尔生理学或医学奖，并被视为民族英雄，这是当之无愧的。",
+                grammarPoints: "1. It is fitting that ... ……是恰当的、当之无愧的，it 是形式主语，that 从句是真正的主语。\n2. the Nobel Prize in Physiology or Medicine 诺贝尔生理学或医学奖。\n3. be considered ... 被认为是……，这里使用被动语态。\n4. won 叙述过去获奖的事实，is considered 描述当前的评价。"
+            },
+            {
+                english: "From Tu Youyou, I’ve learned that determination and selfless dedication are the key to success.",
+                chinese: "从屠呦呦身上，我懂得了决心和无私奉献是成功的关键。",
+                grammarPoints: "1. I've learned 是现在完成时，强调学习所得对现在的影响。\n2. that 引导宾语从句，作 learned 的宾语。\n3. determination 决心；dedication 奉献。\n4. the key to ... ……的关键，to 是介词。"
+            },
+            {
+                english: "I will follow her example, study hard, and do my best to make contributions to society one day.",
+                chinese: "我会以她为榜样，努力学习，并尽最大努力在将来的某一天为社会作出贡献。",
+                grammarPoints: "1. follow one's example 以某人为榜样。\n2. follow、study 和 do 是并列动词，共用 will。\n3. do one's best to do sth. 尽某人最大努力做某事。\n4. make contributions to ... 为……作出贡献。\n5. one day 在这里表示“将来有一天”。"
+            }
+        ]
+    },
+    {
         title: "9AU2: A Great Idea",
         audioPath: "/audio/9au2.wav",
         content: `Dear teachers and classmates,
@@ -767,6 +841,84 @@ Li Ming`,
         ]
     },
     {
+        title: "9AU5: My favourite film",
+        audioPath: "/audio/9au5.wav",
+        content: `I’m Li Fang from Class 1, Grade 9. Among all the films I’ve watched, Ne Zha 2 is absolutely my favourite.
+
+Ne Zha 2 is a 2025 Chinese animated fantasy film directed by Yang Yu. It continues the story of Ne Zha, a young boy born with demonic powers. In this film, he battles against more powerful enemies and struggles with his identity. He finally accepts himself and becomes a true hero.
+
+I recommend Ne Zha 2 for three reasons. First, the visual effects are stunning—every frame is like a painting. Second, the plot is deeply moving. The love between Ne Zha and his mother reminds us that we all need someone who believes in us. Third, the film delivers an important message: Our identity is not given by others, but created by ourselves.
+
+If you haven’t watched Ne Zha 2, do yourself a favour. It’s more than a film—it’s an experience that stays with you.`,
+        sentences: [
+            {
+                english: "I’m Li Fang from Class 1, Grade 9.",
+                chinese: "我是九年级一班的李芳。",
+                grammarPoints: "1. I'm ... from ... 用于介绍姓名及所属班级等信息。\n2. 英语中通常先说班级，再说年级：Class 1, Grade 9。"
+            },
+            {
+                english: "Among all the films I’ve watched, Ne Zha 2 is absolutely my favourite.",
+                chinese: "在我看过的所有电影中，《哪吒2》绝对是我最喜欢的。",
+                grammarPoints: "1. among all the films 在所有电影中。\n2. I've watched 是省略了关系代词的定语从句，修饰 films，使用现在完成时。\n3. absolutely 绝对地，是副词。\n4. my favourite 在这里指“我最喜欢的电影”。"
+            },
+            {
+                english: "Ne Zha 2 is a 2025 Chinese animated fantasy film directed by Yang Yu.",
+                chinese: "《哪吒2》是一部于2025年推出、由杨宇执导的中国奇幻动画电影。",
+                grammarPoints: "1. animated fantasy film 奇幻动画电影。\n2. directed by Yang Yu 是过去分词短语作后置定语，修饰 film，表示“由杨宇执导的”。"
+            },
+            {
+                english: "It continues the story of Ne Zha, a young boy born with demonic powers.",
+                chinese: "它延续了哪吒的故事。哪吒是一个天生拥有魔力的小男孩。",
+                grammarPoints: "1. continue the story 延续故事。\n2. a young boy ... 是同位语，补充说明 Ne Zha 的身份。\n3. born with ... 是过去分词短语作后置定语，意为“天生具有……的”。\n4. demonic powers 魔力、恶魔的力量。"
+            },
+            {
+                english: "In this film, he battles against more powerful enemies and struggles with his identity.",
+                chinese: "在这部电影中，他与更强大的敌人作战，也在为自己的身份而挣扎。",
+                grammarPoints: "1. battle against ... 与……作战。\n2. more powerful 是 powerful 的比较级。\n3. struggle with ... 为……挣扎、努力应对……。\n4. battles 和 struggles 是并列谓语，主语 he 是第三人称单数。"
+            },
+            {
+                english: "He finally accepts himself and becomes a true hero.",
+                chinese: "他最终接纳了自己，成为一名真正的英雄。",
+                grammarPoints: "1. accept oneself 接纳自己，himself 是反身代词。\n2. accepts 和 becomes 是并列谓语。\n3. a true hero 一名真正的英雄。"
+            },
+            {
+                english: "I recommend Ne Zha 2 for three reasons.",
+                chinese: "我推荐《哪吒2》有三个原因。",
+                grammarPoints: "1. recommend 在这里是动词，意为“推荐”。\n2. for three reasons 表示“出于三个原因”，用于引出后文的分点说明。"
+            },
+            {
+                english: "First, the visual effects are stunning—every frame is like a painting.",
+                chinese: "首先，电影的视觉效果令人惊叹——每一帧都像一幅画。",
+                grammarPoints: "1. visual effects 视觉效果。\n2. stunning 令人惊叹的，作表语。\n3. every + 可数名词单数，谓语用单数 is。\n4. be like ... 像……，like 在这里是介词。"
+            },
+            {
+                english: "Second, the plot is deeply moving.",
+                chinese: "其次，电影情节十分感人。",
+                grammarPoints: "1. plot 情节。\n2. deeply 是副词，修饰形容词 moving。\n3. moving 感人的，通常形容事物；moved 感动的，通常描述人的感受。"
+            },
+            {
+                english: "The love between Ne Zha and his mother reminds us that we all need someone who believes in us.",
+                chinese: "哪吒和母亲之间的爱提醒我们，每个人都需要一个相信自己的人。",
+                grammarPoints: "1. between A and B 在 A 与 B 之间。\n2. remind sb. that ... 提醒某人……，that 引导宾语从句。\n3. who believes in us 是定语从句，修饰 someone。\n4. believe in sb. 信任某人、相信某人的能力。"
+            },
+            {
+                english: "Third, the film delivers an important message: Our identity is not given by others, but created by ourselves.",
+                chinese: "第三，电影传递了一个重要的信息：我们的身份不是由别人赋予的，而是由自己创造的。",
+                grammarPoints: "1. deliver a message 传递一个信息。\n2. not ... but ... 不是……而是……，连接并列成分。\n3. is given 和 is created 都是一般现在时的被动语态，后者省略了 is。\n4. by ourselves 在这里表示“由我们自己”，指出动作的执行者。"
+            },
+            {
+                english: "If you haven’t watched Ne Zha 2, do yourself a favour.",
+                chinese: "如果你还没有看过《哪吒2》，就为自己做件好事，去看看吧。",
+                grammarPoints: "1. If 引导条件状语从句，从句使用现在完成时的否定形式 haven't watched。\n2. do yourself a favour 字面意思是“帮自己一个忙”，这里用于劝说读者去看这部电影。\n3. 主句是省略主语 you 的祈使句，动词用原形。"
+            },
+            {
+                english: "It’s more than a film—it’s an experience that stays with you.",
+                chinese: "它不只是一部电影，更是一段会长久留在你心中的体验。",
+                grammarPoints: "1. more than 在这里表示“不仅仅是”。\n2. that stays with you 是定语从句，修饰 experience。\n3. stay with sb. 在这里指某种感受或记忆长久留在某人心中。"
+            }
+        ]
+    },
+    {
         title: "9AU6: Healthy Eating, Healthy Growth",
         audioPath: "/audio/9au6.wav",
         content: `Dear fellow students,
@@ -846,6 +998,69 @@ Li Hua`,
                 english: "Li Hua",
                 chinese: "李华",
                 grammarPoints: "倡议书署名。"
+            }
+        ]
+    },
+    {
+        title: "9AU7: Reading Can Make a Difference",
+        audioPath: "/audio/9au7.wav",
+        content: `Dear fellow students,
+
+It’s my great honor to stand here to give a speech about “Reading can make a difference”. In recent years, what concerns me most is that an increasing number of students lack enthusiasm in reading any books. The main reason can be online distractions such as video games, social platforms and so on. Meanwhile, students may lose their patience when facing piles of books.
+
+However, students at this age should read as many books as they can. It is beneficial for them to flip pages and enjoy the world in books. On one hand, they can accumulate much knowledge and gain appropriate advice. On the other hand, reading can stimulate their eagerness to study.
+
+All in all, it is firmly believed that if we spare some time to read, we can improve ourselves both physically and mentally.`,
+        sentences: [
+            {
+                english: "Dear fellow students,",
+                chinese: "亲爱的同学们：",
+                grammarPoints: "Dear + 称呼是演讲常用的开头；fellow students 指同学们。"
+            },
+            {
+                english: "It’s my great honor to stand here to give a speech about “Reading can make a difference”.",
+                chinese: "我很荣幸站在这里，发表一篇关于“阅读可以带来改变”的演讲。",
+                grammarPoints: "1. It's my great honor to do sth. 我很荣幸做某事；it 是形式主语。\n2. give a speech about ... 就……发表演讲。\n3. make a difference 产生影响、带来改变。"
+            },
+            {
+                english: "In recent years, what concerns me most is that an increasing number of students lack enthusiasm in reading any books.",
+                chinese: "近年来，最让我担忧的是，越来越多的学生对阅读书籍缺乏热情。",
+                grammarPoints: "1. what concerns me most 是主语从句，意为“最让我担忧的事情”。\n2. that 引导表语从句，说明所担忧的内容。\n3. an increasing number of + 可数名词复数，表示“越来越多的……”。\n4. lack 是动词，意为“缺乏”；enthusiasm 是名词，意为“热情”。"
+            },
+            {
+                english: "The main reason can be online distractions such as video games, social platforms and so on.",
+                chinese: "主要原因可能是电子游戏、社交平台等网络干扰。",
+                grammarPoints: "1. can 在这里表达可能性。\n2. online distractions 网络干扰、使人分心的网络事物。\n3. such as 用于举例；and so on 表示“等等”。"
+            },
+            {
+                english: "Meanwhile, students may lose their patience when facing piles of books.",
+                chinese: "与此同时，学生们面对一大堆书时，可能会失去耐心。",
+                grammarPoints: "1. Meanwhile 与此同时。\n2. may + 动词原形，表示“可能……”。\n3. lose one's patience 失去耐心。\n4. when facing ... 是时间状语从句的省略形式，可还原为 when they are facing ...。\n5. piles of 一大堆、成堆的。"
+            },
+            {
+                english: "However, students at this age should read as many books as they can.",
+                chinese: "然而，这个年龄段的学生应该尽可能多读书。",
+                grammarPoints: "1. at this age 在这个年龄段。\n2. should + 动词原形，表示建议。\n3. as many + 可数名词复数 + as sb. can，表示“某人尽可能多的……”。"
+            },
+            {
+                english: "It is beneficial for them to flip pages and enjoy the world in books.",
+                chinese: "对他们来说，翻阅书页、享受书中的世界是有益的。",
+                grammarPoints: "1. It is + 形容词 + for sb. + to do sth.，表示“对某人来说，做某事是……的”。\n2. beneficial 有益的。\n3. flip pages 翻阅书页，在这里指读书。\n4. flip 和 enjoy 是并列动词，共用前面的 to。"
+            },
+            {
+                english: "On one hand, they can accumulate much knowledge and gain appropriate advice.",
+                chinese: "一方面，他们可以积累大量知识，并获得适当的建议。",
+                grammarPoints: "1. On one hand ... On the other hand ... 一方面……另一方面……。\n2. accumulate 积累；gain 获得。\n3. knowledge 和 advice 都是不可数名词。\n4. appropriate 合适的、恰当的。"
+            },
+            {
+                english: "On the other hand, reading can stimulate their eagerness to study.",
+                chinese: "另一方面，阅读能够激发他们的学习热情。",
+                grammarPoints: "1. reading 是动名词作主语。\n2. stimulate 激发、促进。\n3. eagerness to do sth. 做某事的热切愿望。"
+            },
+            {
+                english: "All in all, it is firmly believed that if we spare some time to read, we can improve ourselves both physically and mentally.",
+                chinese: "总而言之，人们坚信，如果我们抽出一些时间阅读，就能在身体和精神两方面提升自己。",
+                grammarPoints: "1. All in all 总而言之。\n2. It is firmly believed that ... 人们坚信……，it 是形式主语，that 引导主语从句。\n3. if 引导条件状语从句。\n4. spare some time to do sth. 抽出一些时间做某事。\n5. both ... and ... 两者都，physically 和 mentally 都是副词，分别表示“身体上”和“精神上”。"
             }
         ]
     },
